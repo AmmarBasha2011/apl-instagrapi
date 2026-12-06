@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة instagrapi لـ APL.
 
-مكتبة instagrapi للغة APL.
+مكتبة instagrapi — مكتبة instagrapi للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية instagrapi، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -49,7 +49,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_أنواع_ستوري_هاشتاج": "instagrapi.types.StoryHashtag",
     "ينستاجرابي_أنواع_سكروبير_سبريتيشيت_معلومات": "instagrapi.types.ScrubberSpritesheetInfo",
     "ينستاجرابي_أنواع_سكروبير_سبريتيشيت_معلومات_كانديداتيس": "instagrapi.types.ScrubberSpritesheetInfoCandidates",
-    "ينستاجرابي_أنواع_سيكونداري_اكاونت": "instagrapi.types.SecondaryAccount",
     "ينستاجرابي_أنواع_شار": "instagrapi.types.Share",
     "ينستاجرابي_أنواع_شاريد_ميديا_يماج_فيرسيونس": "instagrapi.types.SharedMediaImageVersions",
     "ينستاجرابي_أنواع_شاريد_ميديا_يماج_كانديدات": "instagrapi.types.SharedMediaImageCandidate",
@@ -98,9 +97,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_أنواع_وسير_فاليدات_يكستيرنال_ورل": "instagrapi.types.User.validate_external_url",
     "ينستاجرابي_أنواع_وسيرتاج": "instagrapi.types.Usertag",
     "ينستاجرابي_أنواع_يكسبيرينج_ميديا_اكتيون_سوماري": "instagrapi.types.ExpiringMediaActionSummary",
-    "ينستاجرابي_بوبليك_كورل_بوبليك_كورل_ادابتير": "instagrapi.public_curl.PublicCurlAdapter",
-    "ينستاجرابي_بوبليك_كورل_بوبليك_كورل_ادابتير_أغلق": "instagrapi.public_curl.PublicCurlAdapter.close",
-    "ينستاجرابي_بوبليك_كورل_بوبليك_كورل_ادابتير_سيند": "instagrapi.public_curl.PublicCurlAdapter.send",
     "ينستاجرابي_ترانسبورتس_إنشاء_كورل_ه_2_ادابتير": "instagrapi.transports.create_curl_h2_adapter",
     "ينستاجرابي_ريلتيم_فبنس_FBNS_توبيكس": "instagrapi.realtime.fbns.FBNSTopics",
     "ينستاجرابي_ريلتيم_فبنس_فبنس_ديفيك_اوث": "instagrapi.realtime.fbns.FbnsDeviceAuth",
@@ -185,8 +181,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_ستوري_ستوري_بويلدير_فوتو": "instagrapi.story.StoryBuilder.photo",
     "ينستاجرابي_ستوري_ستوري_بويلدير_فيديو": "instagrapi.story.StoryBuilder.video",
     "ينستاجرابي_ستوري_ستوري_بويلدير_فيديو_فيت": "instagrapi.story.StoryBuilder.video_fit",
-    "ينستاجرابي_سيكونداري_ريجيستراتيون": "instagrapi.secondary.registration",
-    "ينستاجرابي_سيكونداري_كونتينواتيون": "instagrapi.secondary.continuation",
     "ينستاجرابي_كلينت": "instagrapi.Client",
     "ينستاجرابي_كلينت_ضبط_بروكسي": "instagrapi.Client.set_proxy",
     "ينستاجرابي_ميكسينس_اتيستاتيون_ديفيك_اتيستاتيون_ميكسين": "instagrapi.mixins.attestation.DeviceAttestationMixin",
@@ -466,7 +460,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_ميكسينس_ستوري_ستوري_ميكسين_وسير_ستوريس": "instagrapi.mixins.story.StoryMixin.user_stories",
     "ينستاجرابي_ميكسينس_ستوري_ستوري_ميكسين_وسير_ستوريس_جقل": "instagrapi.mixins.story.StoryMixin.user_stories_gql",
     "ينستاجرابي_ميكسينس_ستوري_ستوري_ميكسين_وسير_ستوريس_ف_1": "instagrapi.mixins.story.StoryMixin.user_stories_v1",
-    "ينستاجرابي_ميكسينس_ستوري_ستوري_ميكسين_وسير_ستوريس_ويب": "instagrapi.mixins.story.StoryMixin.user_stories_web",
     "ينستاجرابي_ميكسينس_ستوري_ستوري_ميكسين_وسيرس_ستوريس_جقل": "instagrapi.mixins.story.StoryMixin.users_stories_gql",
     "ينستاجرابي_ميكسينس_سيجنوب_سيجن_وب_ميكسين": "instagrapi.mixins.signup.SignUpMixin",
     "ينستاجرابي_ميكسينس_سيجنوب_سيجن_وب_ميكسين_اكاونتس_إنشاء": "instagrapi.mixins.signup.SignUpMixin.accounts_create",
@@ -507,11 +500,8 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_فبسيرتش_عنصر": "instagrapi.mixins.fbsearch.FbSearchMixin.fbsearch_item",
     "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_فبسيرتش_كيورد_تيبيهيد": "instagrapi.mixins.fbsearch.FbSearchMixin.fbsearch_keyword_typeahead",
     "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ميديا_سيرتش": "instagrapi.mixins.fbsearch.FbSearchMixin.media_search",
-    "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ميديا_سيرتش_توب_جقل": "instagrapi.mixins.fbsearch.FbSearchMixin.media_search_top_gql",
-    "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ميديا_سيرتش_توب_جقل_مقطع": "instagrapi.mixins.fbsearch.FbSearchMixin.media_search_top_gql_chunk",
     "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ويب_سيرتش_توبسيرتش": "instagrapi.mixins.fbsearch.FbSearchMixin.web_search_topsearch",
     "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ويب_سيرتش_توبسيرتش_هاشتاجس": "instagrapi.mixins.fbsearch.FbSearchMixin.web_search_topsearch_hashtags",
-    "ينستاجرابي_ميكسينس_فبسيرتش_فب_سيرتش_ميكسين_ويب_سيرتش_وسيرس": "instagrapi.mixins.fbsearch.FbSearchMixin.web_search_users",
     "ينستاجرابي_ميكسينس_فوتو_دونلود_فوتو_ميكسين": "instagrapi.mixins.photo.DownloadPhotoMixin",
     "ينستاجرابي_ميكسينس_فوتو_دونلود_فوتو_ميكسين_فوتو_دونلود": "instagrapi.mixins.photo.DownloadPhotoMixin.photo_download",
     "ينستاجرابي_ميكسينس_فوتو_دونلود_فوتو_ميكسين_فوتو_دونلود_حسب_ورل": "instagrapi.mixins.photo.DownloadPhotoMixin.photo_download_by_url",
@@ -593,10 +583,8 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_بولك_احذف": "instagrapi.mixins.comment.CommentMixin.comment_bulk_delete",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_بين": "instagrapi.mixins.comment.CommentMixin.comment_pin",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ليك": "instagrapi.mixins.comment.CommentMixin.comment_like",
-    "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ليكيرس": "instagrapi.mixins.comment.CommentMixin.comment_likers",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ليكيرس_جقل": "instagrapi.mixins.comment.CommentMixin.comment_likers_gql",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ليكيرس_جقل_مقطع": "instagrapi.mixins.comment.CommentMixin.comment_likers_gql_chunk",
-    "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ليكيرس_ف_1": "instagrapi.mixins.comment.CommentMixin.comment_likers_v1",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ونبين": "instagrapi.mixins.comment.CommentMixin.comment_unpin",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_كومينت_ونليك": "instagrapi.mixins.comment.CommentMixin.comment_unlike",
     "ينستاجرابي_ميكسينس_كومينت_كومينت_ميكسين_ميديا_تدفق_كومينتس_ف_1_مقطع": "instagrapi.mixins.comment.CommentMixin.media_stream_comments_v1_chunk",
@@ -637,7 +625,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_ميكسينس_لوكاتيون_لوكاتيون_ميكسين_لوكاتيون_ميدياس_ف_1": "instagrapi.mixins.location.LocationMixin.location_medias_v1",
     "ينستاجرابي_ميكسينس_لوكاتيون_لوكاتيون_ميكسين_لوكاتيون_ميدياس_ف_1_مقطع": "instagrapi.mixins.location.LocationMixin.location_medias_v1_chunk",
     "ينستاجرابي_ميكسينس_مولتيبل_اكاونتس_مولتيبل_اكاونتس_ميكسين": "instagrapi.mixins.multiple_accounts.MultipleAccountsMixin",
-    "ينستاجرابي_ميكسينس_مولتيبل_اكاونتس_مولتيبل_اكاونتس_ميكسين_إنشاء_سيكونداري_اكاونت": "instagrapi.mixins.multiple_accounts.MultipleAccountsMixin.create_secondary_account",
     "ينستاجرابي_ميكسينس_مولتيبل_اكاونتس_مولتيبل_اكاونتس_ميكسين_جلب_اكاونت_فاميلي_ف_1": "instagrapi.mixins.multiple_accounts.MultipleAccountsMixin.get_account_family_v1",
     "ينستاجرابي_ميكسينس_مولتيبل_اكاونتس_مولتيبل_اكاونتس_ميكسين_فيتوريد_اكاونتس_ف_1": "instagrapi.mixins.multiple_accounts.MultipleAccountsMixin.featured_accounts_v1",
     "ينستاجرابي_ميكسينس_ميديا_ميديا_ميكسين": "instagrapi.mixins.media.MediaMixin",
@@ -921,7 +908,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_يكستراكتورس_يكستراكت_ستوري_ارتشيف_يوم": "instagrapi.extractors.extract_story_archive_day",
     "ينستاجرابي_يكستراكتورس_يكستراكت_ستوري_جقل": "instagrapi.extractors.extract_story_gql",
     "ينستاجرابي_يكستراكتورس_يكستراكت_ستوري_ف_1": "instagrapi.extractors.extract_story_v1",
-    "ينستاجرابي_يكستراكتورس_يكستراكت_ستوري_ويب": "instagrapi.extractors.extract_story_web",
     "ينستاجرابي_يكستراكتورس_يكستراكت_فيوير": "instagrapi.extractors.extract_viewer",
     "ينستاجرابي_يكستراكتورس_يكستراكت_كوليكتيون": "instagrapi.extractors.extract_collection",
     "ينستاجرابي_يكستراكتورس_يكستراكت_كومينت": "instagrapi.extractors.extract_comment",
@@ -973,7 +959,6 @@ INSTAGRAPI_FUNCS = {
     "ينستاجرابي_يكسيبتيونس_ستوري_نوت_فاوند": "instagrapi.exceptions.StoryNotFound",
     "ينستاجرابي_يكسيبتيونس_سوبميت_فون_رقم_فورم": "instagrapi.exceptions.SubmitPhoneNumberForm",
     "ينستاجرابي_يكسيبتيونس_سيجنوب_سبام_خطأ": "instagrapi.exceptions.SignupSpamError",
-    "ينستاجرابي_يكسيبتيونس_سيكونداري_اكاونت_خطأ": "instagrapi.exceptions.SecondaryAccountError",
     "ينستاجرابي_يكسيبتيونس_سيليكت_كونتاكت_بوينت_ريكوفيري_فورم": "instagrapi.exceptions.SelectContactPointRecoveryForm",
     "ينستاجرابي_يكسيبتيونس_سينتري_بلوك": "instagrapi.exceptions.SentryBlock",
     "ينستاجرابي_يكسيبتيونس_فاليداتيون_خطأ": "instagrapi.exceptions.ValidationError",
@@ -1083,7 +1068,6 @@ INSTAGRAPI_CONSTS = {
     "ينستاجرابي_ستوري_STORY_بويلدير_VIDEO_EXTRA_ميساج": "instagrapi.story.STORY_BUILDER_VIDEO_EXTRA_MESSAGE",
     "ينستاجرابي_ستوري_STORY_بويلدير_بيلو_ميساج": "instagrapi.story.STORY_BUILDER_PILLOW_MESSAGE",
     "ينستاجرابي_ستوري_موفيبي_2_فمبيج_ميساج": "instagrapi.story.MOVIEPY_2_FFMPEG_MESSAGE",
-    "ينستاجرابي_سيكونداري_DOC_ID": "instagrapi.secondary.DOC_ID",
     "ينستاجرابي_ميكسينس_اتيستاتيون_USDID_TOKEN_TTL": "instagrapi.mixins.attestation.USDID_TOKEN_TTL",
     "ينستاجرابي_ميكسينس_اتيستاتيون_USDID_ريجيستراتيون_كلينت_DOC_ID": "instagrapi.mixins.attestation.USDID_REGISTRATION_CLIENT_DOC_ID",
     "ينستاجرابي_ميكسينس_اتيستاتيون_USDID_ريفريش_مارجين": "instagrapi.mixins.attestation.USDID_REFRESH_MARGIN",
@@ -1127,7 +1111,6 @@ INSTAGRAPI_CONSTS = {
     "ينستاجرابي_ميكسينس_كويكسناب_كويكسناب_كلينت_يندبوينت": "instagrapi.mixins.quicksnap.QUICKSNAP_CLIENT_ENDPOINT",
     "ينستاجرابي_ميكسينس_كويكسناب_كويكسناب_هيستوري_فريندلي_NAME": "instagrapi.mixins.quicksnap.QUICKSNAP_HISTORY_FRIENDLY_NAME",
     "ينستاجرابي_ميكسينس_كويكسناب_كويكسناب_هيستوري_كلينت_DOC_ID": "instagrapi.mixins.quicksnap.QUICKSNAP_HISTORY_CLIENT_DOC_ID",
-    "ينستاجرابي_ميكسينس_مولتيبل_اكاونتس_DOC_ID": "instagrapi.mixins.multiple_accounts.DOC_ID",
     "ينستاجرابي_ميكسينس_ميديا_IG_بروفيل_تيميلين_DOC_ID": "instagrapi.mixins.media.IG_PROFILE_TIMELINE_DOC_ID",
     "ينستاجرابي_ميكسينس_ميديا_MEDIA_INFO_DOC_ID": "instagrapi.mixins.media.MEDIA_INFO_DOC_ID",
     "ينستاجرابي_ميكسينس_نوت_INBOX_TRAY_ROOT_FIELD": "instagrapi.mixins.note.INBOX_TRAY_ROOT_FIELD",
@@ -1156,12 +1139,12 @@ INSTAGRAPI_CONSTS = {
     "ينستاجرابي_يماج_وتيل_موفيبي_2_فمبيج_ميساج": "instagrapi.image_util.MOVIEPY_2_FFMPEG_MESSAGE",
 }
 
-IMPORT_MODULES = ['instagrapi', 'instagrapi.config', 'instagrapi.exceptions', 'instagrapi.extractors', 'instagrapi.image_util', 'instagrapi.mixins.account', 'instagrapi.mixins.album', 'instagrapi.mixins.attestation', 'instagrapi.mixins.auth', 'instagrapi.mixins.bloks', 'instagrapi.mixins.captcha', 'instagrapi.mixins.challenge', 'instagrapi.mixins.clip', 'instagrapi.mixins.collection', 'instagrapi.mixins.comment', 'instagrapi.mixins.crossposting', 'instagrapi.mixins.direct', 'instagrapi.mixins.explore', 'instagrapi.mixins.fbsearch', 'instagrapi.mixins.fundraiser', 'instagrapi.mixins.graphql', 'instagrapi.mixins.hashtag', 'instagrapi.mixins.highlight', 'instagrapi.mixins.igtv', 'instagrapi.mixins.insights', 'instagrapi.mixins.location', 'instagrapi.mixins.media', 'instagrapi.mixins.multiple_accounts', 'instagrapi.mixins.note', 'instagrapi.mixins.notification', 'instagrapi.mixins.password', 'instagrapi.mixins.photo', 'instagrapi.mixins.private', 'instagrapi.mixins.public', 'instagrapi.mixins.quicksnap', 'instagrapi.mixins.realtime', 'instagrapi.mixins.share', 'instagrapi.mixins.signup', 'instagrapi.mixins.story', 'instagrapi.mixins.timeline', 'instagrapi.mixins.totp', 'instagrapi.mixins.track', 'instagrapi.mixins.user', 'instagrapi.mixins.video', 'instagrapi.public_curl', 'instagrapi.realtime.client', 'instagrapi.realtime.fbns', 'instagrapi.realtime.mqttot', 'instagrapi.secondary', 'instagrapi.story', 'instagrapi.transports', 'instagrapi.types', 'instagrapi.utils.auth', 'instagrapi.utils.ids', 'instagrapi.utils.iterators', 'instagrapi.utils.logging', 'instagrapi.utils.serialization', 'instagrapi.utils.timing', 'instagrapi.utils.upload', 'instagrapi.utils.validation', 'instagrapi.utils.video', 'instagrapi.utls', 'instagrapi.utls_build', 'instagrapi.utls_native', 'instagrapi.zones']
+IMPORT_MODULES = ['instagrapi', 'instagrapi.config', 'instagrapi.exceptions', 'instagrapi.extractors', 'instagrapi.image_util', 'instagrapi.mixins.account', 'instagrapi.mixins.album', 'instagrapi.mixins.attestation', 'instagrapi.mixins.auth', 'instagrapi.mixins.bloks', 'instagrapi.mixins.captcha', 'instagrapi.mixins.challenge', 'instagrapi.mixins.clip', 'instagrapi.mixins.collection', 'instagrapi.mixins.comment', 'instagrapi.mixins.crossposting', 'instagrapi.mixins.direct', 'instagrapi.mixins.explore', 'instagrapi.mixins.fbsearch', 'instagrapi.mixins.fundraiser', 'instagrapi.mixins.graphql', 'instagrapi.mixins.hashtag', 'instagrapi.mixins.highlight', 'instagrapi.mixins.igtv', 'instagrapi.mixins.insights', 'instagrapi.mixins.location', 'instagrapi.mixins.media', 'instagrapi.mixins.multiple_accounts', 'instagrapi.mixins.note', 'instagrapi.mixins.notification', 'instagrapi.mixins.password', 'instagrapi.mixins.photo', 'instagrapi.mixins.private', 'instagrapi.mixins.public', 'instagrapi.mixins.quicksnap', 'instagrapi.mixins.realtime', 'instagrapi.mixins.share', 'instagrapi.mixins.signup', 'instagrapi.mixins.story', 'instagrapi.mixins.timeline', 'instagrapi.mixins.totp', 'instagrapi.mixins.track', 'instagrapi.mixins.user', 'instagrapi.mixins.video', 'instagrapi.realtime.client', 'instagrapi.realtime.fbns', 'instagrapi.realtime.mqttot', 'instagrapi.story', 'instagrapi.transports', 'instagrapi.types', 'instagrapi.utils.auth', 'instagrapi.utils.ids', 'instagrapi.utils.iterators', 'instagrapi.utils.logging', 'instagrapi.utils.serialization', 'instagrapi.utils.timing', 'instagrapi.utils.upload', 'instagrapi.utils.validation', 'instagrapi.utils.video', 'instagrapi.utls', 'instagrapi.utls_build', 'instagrapi.utls_native', 'instagrapi.zones']
 IMPORT_CHECK = r"(?<![\w.])(?:instagrapi)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 INSTAGRAPI_HELP = [
-    "# instagrapi - مكتبة instagrapi للغة APL",
+    "# instagrapi - مكتبة instagrapi — مكتبة instagrapi للغة APL للغة APL",
 ]
 
 _INSTAGRAPI_TOKEN = re.compile(
